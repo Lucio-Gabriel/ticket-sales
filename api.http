@@ -1,0 +1,64 @@
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+    "email": "use@user.com", 
+    "password": "secret"
+}
+
+###
+POST http://localhost:3000/patners
+Content-Type: application/json
+
+{
+    "name": "Partner 1",
+    "email": "use@user.com", 
+    "password": "secret",
+    "company_name": "Company Name 1"
+}
+
+###
+POST http://localhost:3000/customers
+Content-Type: application/json
+
+{
+    "name": "Partner 1",
+    "email": "use@user.com", 
+    "password": "secret",
+    "address": "address teste",
+    "phone": "3333333333"
+}
+
+###
+POST http://localhost:3000/events
+Content-Type: application/json
+
+{
+    "name": "Evento teste 1",
+    "description": "descrição do envento",
+    "date": "2025-01-01T08:00:00", 
+    "location": "Rua x, bairro etc",
+}
+
+### Criação do evento pelo parceiros
+POST http://localhost:3000/partners/events
+Content-Type: application/json
+
+{
+    "name": "Evento teste 1",
+    "description": "descrição do envento",
+    "date": "2025-01-01T08:00:00", 
+    "location": "Rua x, bairro etc",
+}
+
+### Listagem de evento do parceiro
+GET http://localhost:3000/events
+
+### Listagem de um evento do parceiro
+GET http://localhost:3000/events/1
+
+### Listagem de eventos
+GET http://localhost:3000/partners/events
+ 
+### Listagem de um evento
+GET http://localhost:3000/partners/events/1
